@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/SubtitleForEveryone-Mark.svg" alt="SubtitleForEveryone logo" width="116" />
+</p>
+
 <h1 align="center">SubtitleForEveryone — v0.1.0</h1>
 
 <p align="center">
